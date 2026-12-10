@@ -1,6 +1,6 @@
 {
   "lockVersion": 1,
-  "standard": "1.7.0",
+  "standard": "1.7.2",
   "entries": [
     {
       "id": "block:.gitattributes#editorconfig",
@@ -200,7 +200,7 @@
     {
       "id": "yaml:.github/workflows/ci.yml#[\"jobs\",\"result\"]",
       "module": "ci",
-      "hash": "6f50b076ac349f7fa8188ed00122af74883975c9f5c7ddcf1e793e04c7d54092",
+      "hash": "5220e587c83ff6f20aedef55663f5df8ce0f3dde2368c369ed1819334c4e932c",
       "target": {
         "kind": "yaml",
         "path": ".github/workflows/ci.yml",
